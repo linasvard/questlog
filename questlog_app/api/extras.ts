@@ -19,7 +19,7 @@ export async function GET(request: Request) {
     return Response.json(extra);
   } catch (error) {
     const message = error instanceof Error ? error.message : 'Unknown error';
-    return (Response.json({ error: message }), { status: 500 });
+    return Response.json({ error: message }, { status: 500 });
   }
 }
 
